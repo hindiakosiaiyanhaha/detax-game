@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DETAX Game</title>
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.55.2/dist/phaser.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- LOGIN -->
+  <div id="login-box">
+    <h2>Login</h2>
+    <input type="text" id="login-username" placeholder="Username"><br>
+    <input type="password" id="login-password" placeholder="Password"><br>
+    <button onclick="login()">Login</button>
+    <button onclick="showRegister()">Register</button>
+  </div>
+
+  <!-- REGISTER -->
+  <div id="register-box">
+    <h2>Register</h2>
+    <input type="text" id="register-username" placeholder="Username"><br>
+    <input type="password" id="register-password" placeholder="Password"><br>
+    <button onclick="register()">Register</button>
+    <button onclick="showLogin()">Back to Login</button>
+  </div>
+
+  <!-- GAME -->
+  <div id="game-container"></div>
+
+  <!-- QUESTIONS -->
+  <div id="question-box">
+    <h3 id="question-text"></h3>
+    <div id="choices"></div>
+    <button id="submit-answer">Submit Answer</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

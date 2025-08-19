@@ -1,0 +1,49 @@
+body { 
+  margin: 0; 
+  padding: 0; 
+  background: #111; 
+  font-family: Arial; 
+  color: white; 
+}
+
+#login-box, #register-box {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  background: #222;
+  padding: 20px;
+  border-radius: 10px;
+  display: none;
+  text-align: center;
+}
+
+input {
+  margin: 5px;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#game-container {
+  display: none;
+}
+
+#question-box {
+  display: none;
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #333;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
